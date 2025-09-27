@@ -1,3 +1,4 @@
+import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import ThreatLandscape from "@/components/ThreatLandscape";
 import CoreFunctionalities from "@/components/CoreFunctionalities";
@@ -7,14 +8,15 @@ import ImpactJustification from "@/components/ImpactJustification";
 
 const Index = () => {
   return (
-    <main className="bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground">
+      <Navigation />
       <Hero />
       <ThreatLandscape />
       <CoreFunctionalities />
       <DesignStrategy />
       <DeploymentPlan />
       <ImpactJustification />
-    </main>
+    </div>
   );
 };
 
