@@ -1,9 +1,11 @@
 import { Shield, Globe, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ParticleBackground from "./ParticleBackground";
 
 const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <ParticleBackground />
       {/* Background Effects */}
       <div className="absolute inset-0 bg-gradient-cyber">
         <div className="absolute inset-0 opacity-50" style={{

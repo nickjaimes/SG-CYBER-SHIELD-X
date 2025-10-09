@@ -13,6 +13,7 @@ import {
   HandHeart,
   Zap
 } from "lucide-react";
+import AnimatedCounter from "./AnimatedCounter";
 
 const ImpactJustification = () => {
   const urgencyFactors = [
@@ -196,15 +197,31 @@ const ImpactJustification = () => {
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               <div className="text-center">
-                <div className="text-3xl font-bold text-destructive mb-2">1,000,000+</div>
+                <AnimatedCounter 
+                  end={1000000} 
+                  suffix="+" 
+                  duration={2500}
+                  className="text-3xl font-bold text-destructive mb-2" 
+                />
                 <div className="text-sm text-muted-foreground">People victimized daily by AI attacks</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-warning mb-2">$28.6B</div>
+                <AnimatedCounter 
+                  end={28.6} 
+                  prefix="$" 
+                  suffix="B" 
+                  decimals={1}
+                  duration={2500}
+                  className="text-3xl font-bold text-warning mb-2" 
+                />
                 <div className="text-sm text-muted-foreground">Lost monthly to AI cybercrime</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-primary mb-2">0</div>
+                <AnimatedCounter 
+                  end={0} 
+                  duration={2500}
+                  className="text-3xl font-bold text-primary mb-2" 
+                />
                 <div className="text-sm text-muted-foreground">People need to suffer if we act now</div>
               </div>
             </div>

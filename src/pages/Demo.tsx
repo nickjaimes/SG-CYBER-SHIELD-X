@@ -19,6 +19,8 @@ import {
   RotateCcw
 } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import ThreatVisualizer from "@/components/ThreatVisualizer";
+import Globe3D from "@/components/Globe3D";
 
 const Demo = () => {
   const [isRunning, setIsRunning] = useState(false);
@@ -129,6 +131,9 @@ const Demo = () => {
             </TabsList>
 
             <TabsContent value="simulation" className="space-y-6">
+              {/* Threat Visualizer */}
+              <ThreatVisualizer />
+              
               {/* Demo Controls */}
               <Card className="bg-card/80 backdrop-blur-sm">
                 <CardHeader>
@@ -281,6 +286,7 @@ const Demo = () => {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
+                  <Globe3D />
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     {[
                       { region: "North America", nodes: 847, threats: "23,456", status: "Optimal" },

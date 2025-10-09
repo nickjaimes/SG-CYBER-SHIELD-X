@@ -155,6 +155,15 @@ All colors MUST be HSL.
     animation: glow-pulse 3s ease-in-out infinite;
   }
 
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
   /* Scrollbar styling */
   ::-webkit-scrollbar {
     width: 8px;
